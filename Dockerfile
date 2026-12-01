@@ -12,7 +12,7 @@
 # pubspec provably in lockstep. Bump FLUTTER_VERSION together with CI's
 # flutter-version (workflows/ci.yml).
 
-FROM dart:3.14.0 AS build
+FROM dart:3.14.1 AS build
 
 ENV FLUTTER_VERSION=3.50.0 \
     FLUTTER_HOME=/opt/flutter
